@@ -29,6 +29,7 @@
 	kdePackages.dolphin
 
 	# terminal 
+	arf
 	alacritty 
 	fzf 
 	ripgrep
@@ -42,7 +43,6 @@
 	ncdu
 	xlsx2csv 
 	rename
-	radian
 
 	# utilities
 	git
@@ -91,8 +91,8 @@
 	tailscale
 
 	# latex
-	#texliveFull
-	texliveSmall
+	texliveFull
+	#texliveSmall
 	#texstudio
 
 
